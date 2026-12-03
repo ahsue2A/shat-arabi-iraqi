@@ -1,1 +1,5 @@
 
+User-agent: *
+Allow: /
+
+Sitemap: https://lovely-lily-60d054.netlify.app/sitemap.xml
